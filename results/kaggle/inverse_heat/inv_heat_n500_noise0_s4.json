@@ -1,0 +1,46 @@
+{
+  "name": "inv_heat_n500_noise0_s4",
+  "problem": "heat",
+  "noise": 0.0,
+  "n_sensors": 500,
+  "seed": 4,
+  "sigma": 0.0,
+  "true_param": 0.4,
+  "init_param": 0.1,
+  "precision": "float32",
+  "init": "seeded_glorot_uniform",
+  "xla": "off",
+  "layers": [
+    2,
+    64,
+    64,
+    64,
+    64,
+    1
+  ],
+  "n_domain": 2500,
+  "data_weight": 1.0,
+  "adam_iters": 20000,
+  "lr": 0.001,
+  "lbfgs_maxiter": 1000,
+  "lbfgs_iters_run": 457,
+  "lbfgs_stopped_early": true,
+  "final_train_loss_terms": [
+    7.415616209982545e-08,
+    2.278668920219218e-11
+  ],
+  "after_adam": {
+    "estimate": 0.39817506074905396,
+    "rel_error": 0.004562348127365168,
+    "field_l2": 0.002950891352472969
+  },
+  "final": {
+    "estimate": 0.39999979734420776,
+    "rel_error": 5.066394806463315e-07,
+    "field_l2": 1.845482713051637e-05
+  },
+  "seconds_adam": 167.4,
+  "seconds_lbfgs": 263.1,
+  "deepxde": "1.15.0",
+  "tensorflow": "2.21.0"
+}

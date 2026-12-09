@@ -1,0 +1,52 @@
+{
+  "name": "inv_burgers_n50_noise0.05_s0",
+  "problem": "burgers",
+  "noise": 0.05,
+  "n_sensors": 50,
+  "seed": 0,
+  "sigma": 0.0324144027441243,
+  "true_param": 0.003183098861837907,
+  "init_param": 0.01,
+  "precision": "float32",
+  "init": "seeded_glorot_uniform",
+  "xla": "off",
+  "layers": [
+    2,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    1
+  ],
+  "n_domain": 10000,
+  "data_weight": 1.0,
+  "adam_iters": 20000,
+  "lr": 0.001,
+  "lbfgs_maxiter": 1000,
+  "lbfgs_iters_run": 1000,
+  "lbfgs_stopped_early": false,
+  "final_train_loss_terms": [
+    4.3180029024370015e-05,
+    0.000990060274489224
+  ],
+  "after_adam": {
+    "estimate": 0.006277950946241617,
+    "rel_error": 0.9722764572309753,
+    "field_l2": 0.05086411940533148,
+    "field_l2_near_shock": 0.11707799193528758
+  },
+  "final": {
+    "estimate": 0.003964750096201897,
+    "rel_error": 0.2455629775547303,
+    "field_l2": 0.016266132175022697,
+    "field_l2_near_shock": 0.03705441944812506
+  },
+  "seconds_adam": 216.8,
+  "seconds_lbfgs": 565.3,
+  "deepxde": "1.15.0",
+  "tensorflow": "2.21.0"
+}
