@@ -54,4 +54,11 @@ Paired over all noise levels, 500 sensors (15 pairs): PINN error below classical
 | 0.05 | 50 | 3/5 / 1/5 | 1/5 | 9.53e-01 | 1.34e-02 | 10.6 | 3.57 |
 | 0.05 | 500 | 0/5 / 0/5 | 3/5 | 3.34e-01 | 2.56e-03 | 10.7 | 3.47 |
 
+**Follow-up with a larger L-BFGS cap, Burgers: viscosity nu** (main grid cap = 1000; same sensors, noise and seeds)
+
+| noise | sensors | runs | main-grid error median [min, max] | follow-up error median [min, max] | follow-up L-BFGS iterations (median) | follow-up at cap | classical median | follow-up better than main in |
+|---|---|---|---|---|---|---|---|---|
+| 0.01 | 50 | 5 | 7.77e-02 [8.96e-03, 8.42e-01] | 8.03e-02 [1.07e-02, 6.89e-01] | 1157 | 0/5 | 1.56e-02 | 1/5 |
+| 0.01 | 500 | 5 | 9.49e-03 [5.69e-03, 3.52e-02] | 5.89e-03 [4.70e-03, 2.10e-02] | 1316 | 0/5 | 4.20e-03 | 3/5 |
+
 rel. error = |estimate - true| / true. RMS = root mean square over runs. CRLB = Cramer-Rao lower bound on the relative standard deviation of any unbiased estimator (computed from the sensor set; n/a without noise). A run with 5 seeds per setting is a small sample: read medians and counts, not p-values.
